@@ -1,0 +1,32 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "--target=wasm32",
+      "-Oz",
+      "-flto",
+      "-c",
+      "-o",
+      "app.o",
+      "app.c"
+    ],
+    "directory": "/home/albert/code/probe/wasm-calc",
+    "file": "/home/albert/code/probe/wasm-calc/app.c",
+    "output": "/home/albert/code/probe/wasm-calc/app.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "--target=wasm32",
+      "-Oz",
+      "-flto",
+      "-c",
+      "-o",
+      "web.o",
+      "web.c"
+    ],
+    "directory": "/home/albert/code/probe/wasm-calc",
+    "file": "/home/albert/code/probe/wasm-calc/web.c",
+    "output": "/home/albert/code/probe/wasm-calc/web.o"
+  }
+]
